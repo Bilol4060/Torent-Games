@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>GameAdmin - Pro Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c210fe",
+                        "background-light": "#f8f5f8",
+                        "background-dark": "#1e0f23",
+                        "panel-dark": "#2a1631",
+                        "accent-purple": "#3d2246"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .glass-panel {
+            background: rgba(61, 34, 70, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(194, 16, 254, 0.1);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #3d2246;
+            border-radius: 10px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #c210fe;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex overflow-hidden">
+    <!-- Sidebar -->
+    <aside
+        class="w-64 border-r border-primary/10 bg-background-light dark:bg-background-dark flex flex-col h-screen shrink-0">
+        <div class="p-6 flex items-center gap-3">
+            <div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white">
+                <span class="material-symbols-outlined text-2xl">sports_esports</span>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg tracking-tight leading-none">GameAdmin</h1>
+                <span class="text-xs text-primary font-medium uppercase tracking-wider">Super Admin</span>
+            </div>
+        </div>
+        <nav class="flex-1 px-4 space-y-2 mt-4">
+            <a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary text-white transition-all" href="./admin.html">
+                <span class="material-symbols-outlined">dashboard</span>
+                <span class="font-medium">Dashboard</span>
+            </a>
+            <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-primary/10 hover:text-primary transition-all"
+                href="./gameManage.html">
+                <span class="material-symbols-outlined">library_books</span>
+                <span class="font-medium" id="gamesManagementLink">Games Management</span>
+            </a>
+            <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-primary/10 hover:text-primary transition-all"
+                href="./analitic.html">
+                <span class="material-symbols-outlined">analytics</span>
+                <span class="font-medium">Statistics</span>
+            </a>
+            <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-primary/10 hover:text-primary transition-all"
+                href="./settings.html">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="font-medium">Settings</span>
+            </a>
+        </nav>
+        <div class="p-4 mt-auto">
+            <div class="glass-panel rounded-2xl p-4 mb-4">
+                <p class="text-xs text-slate-400 mb-2 uppercase font-bold tracking-widest">Server Status</p>
+                <div class="flex items-center gap-2">
+                    <div class="size-2 bg-green-500 rounded-full animate-pulse"></div>
+                    <span class="text-sm font-medium">Global Nodes: Active</span>
+                </div>
+            </div>
+            <button
+                class="w-full flex items-center justify-center gap-2 px-4 py-3 bg-slate-200 dark:bg-accent-purple rounded-xl font-bold hover:bg-red-500/20 hover:text-red-500 transition-all">
+                 <a href="../index.html">logout</a>
+            </button>
+        </div>
+    </aside>
+    <!-- Main Content -->
+    <main class="flex-1 h-screen overflow-y-auto custom-scrollbar bg-[#160b1b]">
+        <!-- Top Header -->
+        <header class="sticky top-0 z-10 glass-panel border-b-0 px-8 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4 bg-accent-purple/30 px-4 py-2 rounded-xl border border-primary/10 w-96">
+                <span class="material-symbols-outlined text-slate-400">search</span>
+                <input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-slate-500"
+                    placeholder="Search games, players or transactions..." type="text" />
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="relative p-2 text-slate-400 hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span
+                        class="absolute top-2 right-2 size-2 bg-primary rounded-full border-2 border-background-dark"></span>
+                </button>
+                <div class="flex items-center gap-3 pl-6 border-l border-primary/10">
+                    <div class="text-right">
+                        <p class="text-sm font-bold leading-none">Alex Rivera</p>
+                        <p class="text-xs text-slate-500">Global Manager</p>
+                    </div>
+                    <div class="size-10 rounded-full bg-primary/20 border-2 border-primary/40 overflow-hidden">
+                        <img class="size-full object-cover" data-alt="User profile avatar of the admin"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA35TPz2rwNoX5E92WsLsiCJUwTjM0am2fb36HqUnbVo2G6P4XVECFqkhX0aEqOv8OtlsqwCCtyxjICbvF5RoD4L7IT7qhpfqIGmYYMsWmUUElqTMHEhaSIcyguHrKpS5omW_OKWMJ_O93VlClWgFsFHRzWCDuQCx_UrAwC_pxMjljyyTgZ-KU5PgLC2A13NBQa4d6ULRB9SphiAY62IN9ZfSWkagAlpg6mTJ7MfZsVVzvJ-PKlHF12E4a6smiztWBKUK7fMA4jmI" />
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="p-8 max-w-7xl mx-auto space-y-8">
+            <!-- Dashboard Stats Row -->
+            <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-panel p-6 rounded-2xl flex flex-col gap-1">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="p-2 bg-primary/10 text-primary rounded-lg material-symbols-outlined">group</span>
+                        <span
+                            class="text-green-500 text-xs font-bold bg-green-500/10 px-2 py-1 rounded-full">+12.5%</span>
+                    </div>
+                    <p class="text-slate-400 text-sm font-medium">Total Players</p>
+                    <h3 class="text-3xl font-bold">1,420,892</h3>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl flex flex-col gap-1">
+                    <div class="flex justify-between items-start mb-2">
+                        <span
+                            class="p-2 bg-blue-500/10 text-blue-500 rounded-lg material-symbols-outlined">payments</span>
+                        <span
+                            class="text-green-500 text-xs font-bold bg-green-500/10 px-2 py-1 rounded-full">+8.2%</span>
+                    </div>
+                    <p class="text-slate-400 text-sm font-medium">Monthly Revenue</p>
+                    <h3 class="text-3xl font-bold">$142,500</h3>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl flex flex-col gap-1">
+                    <div class="flex justify-between items-start mb-2">
+                        <span
+                            class="p-2 bg-yellow-500/10 text-yellow-500 rounded-lg material-symbols-outlined">bolt</span>
+                        <span
+                            class="text-slate-400 text-xs font-bold bg-slate-500/10 px-2 py-1 rounded-full">Stable</span>
+                    </div>
+                    <p class="text-slate-400 text-sm font-medium">Active Servers</p>
+                    <h3 class="text-3xl font-bold">48 / 50</h3>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl flex flex-col gap-1">
+                    <div class="flex justify-between items-start mb-2">
+                        <span
+                            class="p-2 bg-red-500/10 text-red-500 rounded-lg material-symbols-outlined">support_agent</span>
+                        <span class="text-red-500 text-xs font-bold bg-red-500/10 px-2 py-1 rounded-full">-3.1%</span>
+                    </div>
+                    <p class="text-slate-400 text-sm font-medium">Pending Tickets</p>
+                    <h3 class="text-3xl font-bold">12</h3>
+                </div>
+
+
+            </section>
+
+            <!-- Charts Section -->
+            <section class="grid grid-cols-1 lg:grid-cols-2 gap-6" id="stats">
+                <div class="glass-panel p-6 rounded-2xl">
+                    <div class="flex justify-between items-center mb-6">
+                        <h4 class="font-bold text-lg">Active Players Overview</h4>
+                        <select
+                            class="bg-accent-purple/50 border-none rounded-lg text-xs font-medium focus:ring-primary">
+                            <option>Last 7 Days</option>
+                            <option>Last 30 Days</option>
+                        </select>
+                    </div>
+                    <div class="h-64 flex flex-col gap-2">
+                        <svg class="w-full h-full overflow-visible" viewbox="0 0 500 150">
+                            <defs>
+                                <lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+                                    <stop offset="0%" stop-color="#c210fe" stop-opacity="0.3"></stop>
+                                    <stop offset="100%" stop-color="#c210fe" stop-opacity="0"></stop>
+                                </lineargradient>
+                            </defs>
+                            <path d="M0 120 Q 50 110, 100 80 T 200 60 T 300 90 T 400 30 T 500 40 L 500 150 L 0 150 Z"
+                                fill="url(#chartGradient)"></path>
+                            <path d="M0 120 Q 50 110, 100 80 T 200 60 T 300 90 T 400 30 T 500 40" fill="none"
+                                stroke="#c210fe" stroke-linecap="round" stroke-width="3"></path>
+                            <!-- Vertical Grid lines -->
+                            <line stroke="rgba(194, 16, 254, 0.05)" x1="100" x2="100" y1="0" y2="150"></line>
+                            <line stroke="rgba(194, 16, 254, 0.05)" x1="200" x2="200" y1="0" y2="150"></line>
+                            <line stroke="rgba(194, 16, 254, 0.05)" x1="300" x2="300" y1="0" y2="150"></line>
+                            <line stroke="rgba(194, 16, 254, 0.05)" x1="400" x2="400" y1="0" y2="150"></line>
+                        </svg>
+                        <div
+                            class="flex justify-between text-[10px] text-slate-500 font-bold tracking-widest uppercase pt-2">
+                            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl">
+                    <div class="flex justify-between items-center mb-6">
+                        <h4 class="font-bold text-lg">Revenue Growth</h4>
+                        <div class="flex items-center gap-4">
+                            <div class="flex items-center gap-2">
+                                <div class="size-2 bg-primary rounded-full"></div>
+                                <span class="text-xs text-slate-400">Mobile</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="size-2 bg-slate-500 rounded-full"></div>
+                                <span class="text-xs text-slate-400">Desktop</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-64 flex items-end justify-between gap-4 px-4 pb-8 border-b border-primary/10">
+                        <div class="w-12 bg-accent-purple rounded-t-lg relative group h-[40%]">
+                            <div
+                                class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg">
+                            </div>
+                        </div>
+                        <div class="w-12 bg-accent-purple rounded-t-lg relative group h-[65%]">
+                            <div
+                                class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg">
+                            </div>
+                        </div>
+                        <div class="w-12 bg-accent-purple rounded-t-lg relative group h-[85%]">
+                            <div
+                                class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg">
+                            </div>
+                        </div>
+                        <div class="w-12 bg-accent-purple rounded-t-lg relative group h-[55%]">
+                            <div
+                                class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg">
+                            </div>
+                        </div>
+                        <div class="w-12 bg-accent-purple rounded-t-lg relative group h-[95%]">
+                            <div class="absolute inset-0 bg-primary opacity-100 transition-opacity rounded-t-lg"></div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex justify-between text-[10px] text-slate-500 font-bold tracking-widest uppercase pt-2">
+                        <span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span><span>Week 5</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+            <div>
+                <canvas id="Chart"></canvas>
+            </div>
+            <div class="w-[1000px] mx-auto pt-[100px]">
+                <canvas id="Chart2"></canvas>
+            </div>
+    </main>
+    <script src="./chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+
+</html>

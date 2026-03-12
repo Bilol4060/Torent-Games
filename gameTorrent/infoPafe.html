@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Cyberpunk Frontier | Game Details</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c210fe",
+                        "background-light": "#f8f5f8",
+                        "background-dark": "#0a070b",
+                        "surface-dark": "#1a121e",
+                        "border-dark": "#2d1e33",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(0deg, #0a070b 0%, rgba(10, 7, 11, 0.4) 50%, rgba(10, 7, 11, 0) 100%);
+        }
+
+        .glow-primary {
+            box-shadow: 0 0 20px rgba(194, 16, 254, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+    <!-- Header Component -->
+    <header
+        class="sticky top-0 z-50 w-full border-b border-border-dark bg-background-dark/80 backdrop-blur-md px-4 lg:px-20 py-3">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-8">
+            <div class="flex items-center gap-8">
+                <div class="flex items-center gap-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl">database</span>
+                    <h2 class="text-slate-100 text-xl font-bold tracking-tight">CYBERPUNK <span
+                            class="text-primary">FRONTIER</span></h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium"
+                        href="#">Store</a>
+                    <a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium"
+                        href="#">Library</a>
+                    <a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium"
+                        href="#">Community</a>
+                    <a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium"
+                        href="#">Support</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4 flex-1 max-w-md">
+                <div class="relative w-full group">
+                    <span
+                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+                    <input
+                        class="w-full bg-surface-dark border-border-dark rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-1 focus:ring-primary focus:border-primary transition-all placeholder:text-slate-500"
+                        placeholder="Search games, mods, players..." type="text" />
+                </div>
+                <div class="flex items-center gap-3">
+                    <button class="p-2 text-slate-400 hover:text-slate-100 transition-colors">
+                        <span class="material-symbols-outlined">notifications</span>
+                    </button>
+                    <div
+                        class="h-10 w-10 rounded-full border-2 border-primary/50 overflow-hidden cursor-pointer hover:border-primary transition-colors">
+                        <img class="w-full h-full object-cover" data-alt="User profile avatar with neon border"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6pMivmvh9oPd9ZZe9Dtnkei7eWuqgTqIuxGDdUNXXWIRQUxjKNm4-pFygH5dEZ_f4YDlkhJijSg04HwN-YiZ0KqfiQM56aygIrIEdYsZJ_RqwMuNmnHTPlZZ-HhXrov2WLNPi9QicMXUbiVF3jWIYFbpISczGA6kKk4JEq49VBTG_4H4H32KFcL45-yctr5ryeVED_l4XFtDm1_W5TNcrGRkH5UZ-BayH-GdWJwP7EdJRkAG9rk6ErG48hyYHNPQrSDd972omxPM" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 lg:px-20 pb-20">
+        <!-- Hero Section -->
+        <section class="relative mt-6 rounded-xl overflow-hidden aspect-[21/9] group">
+            <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                data-alt="Epic cinematic panoramic of a futuristic cyberpunk cityscape at night"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdNlsA6LF_FuKqAK0JDO_HbIfuwMLB0d5p9g6IDxHFoSOLrZqTGAEPArTQ5WdgMgDjarMGZs2_F8ugmmHRAZk1NA5fgj6kK69IjPPOPfI0yObsAodNq5qSa2SZJDqxTKpvGWlUxh31dbv9ewztEbkS4TRpeA43SmpCPBZ9uwGF9O5e9iCV38FFa-dIbumnuRTDyeHQ-I85-cC_BOZrpBxOJW5V4ue_qR_ckB5l9yFGbaRc0yLPUqJTOdnwCtHEIjrG2hSjYzU2Jzk" />
+            <div class="absolute inset-0 hero-gradient flex flex-col justify-end p-8 lg:p-12">
+                <div class="flex flex-wrap items-end justify-between gap-6">
+                    <div class="space-y-4">
+                        <div class="flex gap-2">
+                            <span
+                                class="bg-primary/20 text-primary px-3 py-1 rounded text-xs font-bold tracking-widest uppercase">Action</span>
+                            <span
+                                class="bg-primary/20 text-primary px-3 py-1 rounded text-xs font-bold tracking-widest uppercase">RPG</span>
+                            <span
+                                class="bg-primary/20 text-primary px-3 py-1 rounded text-xs font-bold tracking-widest uppercase">Sci-Fi</span>
+                        </div>
+                        <h1 class="text-5xl lg:text-7xl font-black text-white tracking-tighter uppercase italic">
+                            Cyberpunk <br /> Frontier</h1>
+                        <div class="flex items-center gap-6 text-slate-300">
+                            <div class="flex items-center gap-2">
+                                <div class="flex text-primary">
+                                    <span class="material-symbols-outlined fill-1">star</span>
+                                    <span class="material-symbols-outlined fill-1">star</span>
+                                    <span class="material-symbols-outlined fill-1">star</span>
+                                    <span class="material-symbols-outlined fill-1">star</span>
+                                    <span class="material-symbols-outlined">star_half</span>
+                                </div>
+                                <span class="font-bold text-white">4.8</span>
+                                <span class="text-sm">(12,450 Reviews)</span>
+                            </div>
+                            <div class="h-4 w-px bg-slate-700"></div>
+                            <span class="text-sm font-medium">Released: Nov 15, 2024</span>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-surface-dark/90 backdrop-blur-md border border-border-dark p-6 rounded-xl w-full max-w-sm glow-primary">
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <p class="text-slate-400 text-xs uppercase tracking-widest font-bold mb-1">Current Price
+                                </p>
+                                <h3 class="text-3xl font-black text-white">$59.99</h3>
+                            </div>
+                            <div class="bg-green-500/10 text-green-500 px-2 py-1 rounded text-xs font-bold">-20%</div>
+                        </div>
+                        <button
+                            class="w-full bg-primary hover:bg-primary/90 text-white font-black py-4 rounded-lg transition-all transform hover:scale-[1.02] active:scale-95 uppercase tracking-widest mb-3">
+                            Buy Now
+                        </button>
+                        <button
+                            class="w-full border border-border-dark hover:bg-white/5 text-slate-100 font-bold py-3 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-xl">favorite</span>
+                            Add to Wishlist
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Main Content Grid -->
+        <div class="grid lg:grid-cols-3 gap-12 mt-12">
+            <!-- Left Column: Story & Media -->
+            <div class="lg:col-span-2 space-y-12">
+                <!-- About Section -->
+                <section>
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">info</span>
+                        ABOUT THE GAME
+                    </h2>
+                    <div class="prose prose-invert max-w-none text-slate-400 leading-relaxed space-y-4">
+                        <p class="text-lg text-slate-200 font-medium">Welcome to Neo-Veridian, the last bastion of
+                            humanity in a world consumed by hyper-capitalism and digital transcendence.</p>
+                        <p>In <span class="text-white italic">Cyberpunk Frontier</span>, you play as Jax, a freelance
+                            "data-runner" caught between warring megacorporations and underground rebel factions. The
+                            game features a massive open-world city spanning five unique districts, from the glittering
+                            heights of the Executive Spires to the rain-slicked neon alleys of the Underbelly.</p>
+                        <ul class="grid md:grid-cols-2 gap-4 mt-6 list-none p-0">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span>Deep Augmentation System: Customize your body with over 200 mechanical
+                                    upgrades.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span>Reactive Storytelling: Every choice ripples through the city's political
+                                    landscape.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span>Fluid Combat Mechanics: Seamlessly switch between tactical hacking and fast-paced
+                                    gunplay.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span>Dynamic Weather: Experience the "Acid Rain" and "Digital Fog" that redefine
+                                    visibility.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+            <!-- Right Column: Specs & Sidebar -->
+            <div class="space-y-8">
+                <!-- System Requirements Card -->
+                <section class="bg-surface-dark border border-border-dark rounded-xl p-6">
+                    <h2 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">settings_input_component</span>
+                        SYSTEM REQUIREMENTS
+                    </h2>
+                    <div class="space-y-6">
+                        <div>
+                            <p class="text-primary font-bold text-xs uppercase tracking-widest mb-3">Minimum</p>
+                            <ul class="text-sm space-y-2 text-slate-400">
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">OS:</span>
+                                    <span>Windows 10 64-bit</span>
+                                </li>
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">Processor:</span>
+                                    <span>Intel i5-8400 / Ryzen 5 1600</span>
+                                </li>
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">Memory:</span>
+                                    <span>12 GB RAM</span>
+                                </li>
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">Graphics:</span>
+                                    <span>GTX 1060 6GB / RX 580</span>
+                                </li>
+                                <li class="flex justify-between pb-2">
+                                    <span class="text-slate-500">Storage:</span>
+                                    <span>70 GB SSD</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-border-dark">
+                            <p class="text-primary font-bold text-xs uppercase tracking-widest mb-3">Recommended</p>
+                            <ul class="text-sm space-y-2 text-slate-400">
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">OS:</span>
+                                    <span>Windows 11 64-bit</span>
+                                </li>
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">Processor:</span>
+                                    <span>Intel i7-12700 / Ryzen 7 5800X</span>
+                                </li>
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">Memory:</span>
+                                    <span>16 GB RAM</span>
+                                </li>
+                                <li class="flex justify-between border-b border-white/5 pb-2">
+                                    <span class="text-slate-500">Graphics:</span>
+                                    <span>RTX 3070 / RX 6800 XT</span>
+                                </li>
+                                <li class="flex justify-between pb-2">
+                                    <span class="text-slate-500">Storage:</span>
+                                    <span>70 GB NVMe SSD</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <!-- Social/Publisher Sidebar -->
+                <section class="bg-surface-dark border border-border-dark rounded-xl p-6">
+                    <h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-4">Game Information</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Developer:</span>
+                            <span class="text-white hover:text-primary cursor-pointer transition-colors">Neon Nova
+                                Studios</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Publisher:</span>
+                            <span class="text-white hover:text-primary cursor-pointer transition-colors">Frontier
+                                Interactive</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Platform:</span>
+                            <span class="text-white">PC, PS5, Xbox Series X</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex gap-3">
+                        <button
+                            class="flex-1 bg-surface-dark border border-border-dark p-2 rounded hover:text-primary transition-colors">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button
+                            class="flex-1 bg-surface-dark border border-border-dark p-2 rounded hover:text-primary transition-colors">
+                            <span class="material-symbols-outlined">flag</span>
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <!-- Footer Component -->
+    <footer class="border-t border-border-dark bg-surface-dark py-12 px-4 lg:px-20">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2 space-y-6">
+                <div class="flex items-center gap-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl">database</span>
+                    <h2 class="text-slate-100 text-xl font-bold tracking-tight uppercase italic">Cyberpunk Frontier</h2>
+                </div>
+                <p class="text-slate-400 max-w-md">The ultimate frontier of digital entertainment. Explore thousands of
+                    titles, connect with millions of players, and build your digital legacy.</p>
+                <div class="flex gap-4">
+                    <a class="h-10 w-10 rounded-lg bg-background-dark border border-border-dark flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">public</span>
+                    </a>
+                    <a class="h-10 w-10 rounded-lg bg-background-dark border border-border-dark flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">forum</span>
+                    </a>
+                    <a class="h-10 w-10 rounded-lg bg-background-dark border border-border-dark flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">movie</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-widest text-sm">Quick Links</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-widest text-sm">Support</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Report a Bug</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Safety Center</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">System Status</a></li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto mt-12 pt-8 border-t border-border-dark flex flex-wrap justify-between items-center gap-4">
+            <p class="text-slate-500 text-xs">© 2024 Frontier Interactive. All rights reserved. All trademarks are
+                property of their respective owners.</p>
+            <div
+                class="flex items-center gap-6 opacity-40 grayscale hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer">
+                <span class="material-symbols-outlined text-4xl">payments</span>
+                <span class="material-symbols-outlined text-4xl">credit_card</span>
+                <span class="material-symbols-outlined text-4xl">account_balance_wallet</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./info.js"></script>
+</body>
+
+</html>

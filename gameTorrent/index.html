@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>GAMEX | Level Up Your Reality</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c210fe",
+                        "background-light": "#f8f5f8",
+                        "background-dark": "#1e0f23",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(194, 16, 254, 0.4);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(30, 15, 35, 0.4) 0%, rgba(30, 15, 35, 1) 100%);
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+    <!-- Top Navigation Bar -->
+    <header
+        class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2 group cursor-pointer">
+                    <div class="text-primary">
+                        <span class="material-symbols-outlined text-4xl leading-none">videogame_asset</span>
+                    </div>
+                    <h1 class="text-2xl font-bold tracking-tighter text-slate-900 dark:text-white">GAMEX</h1>
+                </div>
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-10">
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Explore</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Trending</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Community</a>
+                </nav>
+                <!-- Actions -->
+                <div class="flex items-center gap-4">
+                    <div
+                        class="hidden sm:flex items-center bg-primary/5 dark:bg-primary/10 rounded-lg px-3 py-1.5 border border-primary/20">
+                        <span class="material-symbols-outlined text-primary text-xl">search</span>
+                        <input id="search_inp"
+                            class="bg-transparent border-none focus:ring-0 text-sm w-32 lg:w-48 placeholder:text-slate-400 dark:placeholder:text-slate-500"
+                            placeholder="Find games..." type="text" />
+                        <button id="search_btn"
+                            class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg font-bold text-sm transition-all neon-glow">
+                            search
+                        </button>
+                    </div>
+                    <button id="login"
+                        class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg font-bold text-sm transition-all neon-glow">
+                        <a href="./admin/admin.html">login</a>
+                    </button>
+                    <button id="sing_in"
+                        class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg font-bold text-sm transition-all neon-glow">
+                        <a href="./signUp.html">Sign up</a>
+                    </button> <button id="login"
+                        class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg font-bold text-sm transition-all neon-glow">
+                        <a href="./singin.html">sign in</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative w-full min-h-[85vh] flex items-center overflow-hidden">
+            <!-- Hero Image Background -->
+
+            <div class="absolute inset-0 z-0">
+
+                <div class="swiper">
+
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                        <!-- Slides -->
+
+                        <div class="swiper-slide">
+                            <div>
+                                <img src="https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/j7KCywhMlpQ4pfl77X3lk/4c9165374f6703738bfa1634159be542/UBDC_960x540_Assassin.jpg"
+                                    alt="logo">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div>
+                                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1750909504"
+                                    alt="logo">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div>
+                                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817070/capsule_616x353.jpg?t=1763569047"
+                                    alt="logo">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div>
+                                <img src="https://www.cyberpunk.net/build/images/pre-order/buy-b/keyart-ue-cs@2x-cd66fd0d.jpg"
+                                    alt="logo">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div>
+                                <img src="https://i.ytimg.com/vi/eaW0tYpxyp0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDfZCf-3KxB5YOHfSmdTCSK7OubhQ"
+                                    alt="logo">
+                            </div>
+                        </div>
+                        ...
+                    </div>
+
+                    <!-- If we need pagination -->
+                    <div class="swiper-pagination"></div>
+
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+
+                    <!-- If we need scrollbar -->
+                    <div class="swiper-scrollbar"></div>
+                </div>
+            </div>
+
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+                <div class="max-w-2xl">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-bold uppercase tracking-widest mb-6">
+                        Next-Gen Gaming Experience
+                    </span>
+                    <h1 class="text-5xl sm:text-7xl font-black text-white leading-tight tracking-tight mb-6">
+                        Level Up Your <span class="text-primary italic">Reality</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-300 mb-10 leading-relaxed font-light">
+                        Experience high-performance titles, immersive worlds, and a global community. The future of
+                        gaming is here, and it's built for you.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
+                        <button
+                            class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 neon-glow">
+                            Join Now
+                            <span class="material-symbols-outlined">rocket_launch</span>
+                        </button>
+                        <button
+                            class="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-xl font-bold text-lg transition-all">
+                            Browse Catalog
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Stats Section -->
+        <section class="py-12 border-y border-primary/10 bg-slate-100 dark:bg-background-dark/50">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <p class="text-primary text-3xl font-bold">2.5M+</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold mt-1">Active Players</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-primary text-3xl font-bold">150+</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold mt-1">Premium Titles</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-primary text-3xl font-bold">99.9%</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold mt-1">Server Uptime</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-primary text-3xl font-bold">24/7</p>
+                    <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold mt-1">Live Support</p>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Games Section -->
+        <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">Featured
+                        Games</h2>
+                    <p class="text-slate-500 dark:text-slate-400 mt-2">Curated selection of this week's top-performing
+                        titles.</p>
+                </div>
+
+            </div>
+            <div id="big_card" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+
+            </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="py-24 bg-primary/5 dark:bg-slate-900/40">
+            <div class="max-w-4xl mx-auto px-4 text-center">
+                <span class="material-symbols-outlined text-primary text-5xl mb-6">mail</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Stay in the Loop</h2>
+                <p class="text-slate-500 dark:text-slate-400 mb-10 max-w-xl mx-auto">Get exclusive updates on new game
+                    releases, community tournaments, and seasonal drops directly to your inbox.</p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                    <input
+                        class="flex-1 bg-white dark:bg-background-dark border border-slate-200 dark:border-primary/20 rounded-xl px-6 py-4 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-white"
+                        placeholder="Enter your email" type="email" />
+                    <button
+                        class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-bold transition-all neon-glow"
+                        type="submit">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-slate-50 dark:bg-background-dark border-t border-primary/10 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">videogame_asset</span>
+                        <h2 class="text-2xl font-bold tracking-tighter text-slate-900 dark:text-white">GAMEX</h2>
+                    </div>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-8">
+                        The world's leading platform for next-gen gaming experiences. Built by gamers, for gamers.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined !text-xl">chat</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined !text-xl">stream</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined !text-xl">groups</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Links -->
+                <div>
+                    <h3 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Platform
+                    </h3>
+                    <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">Browse Games</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Game Pass</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Tournaments</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Leaderboards</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">
+                        Community</h3>
+                    <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">Forums</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Discord Server</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Creator Program</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Events</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Legal
+                    </h3>
+                    <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Cookie Settings</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Support Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-slate-200 dark:border-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500 dark:text-slate-500">
+                <p>© 2024 GAMEX Entertainment Inc. All Rights Reserved.</p>
+                <div class="flex gap-8">
+                    <span>English (US)</span>
+                    <button class="hover:text-primary flex items-center gap-1">
+                        <span class="material-symbols-outlined !text-sm">dark_mode</span>
+                        Dark Mode
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./js.js"></script>
+    <script src="./swiper.js"></script>
+</body>
+
+</html>

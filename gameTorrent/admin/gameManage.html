@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gaming Admin Panel - Games Management</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c210fe",
+                        "background-light": "#f8f5f8",
+                        "background-dark": "#1e0f23",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #35273a;
+            border-radius: 10px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #c210fe;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex">
+    <!-- Top Navigation Bar -->
+    <aside
+        class="w-64 border-r border-primary/10 bg-background-light dark:bg-background-dark flex flex-col h-screen shrink-0">
+        <div class="p-6 flex items-center gap-3">
+            <div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white">
+                <span class="material-symbols-outlined text-2xl">sports_esports</span>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg tracking-tight leading-none">GameAdmin</h1>
+                <span class="text-xs text-primary font-medium uppercase tracking-wider">Super Admin</span>
+            </div>
+        </div>
+        <nav class="flex-1 px-4 space-y-2 mt-4">
+            <a href="#"
+                class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl transition-all bg-primary text-white">
+                <span class="material-symbols-outlined">dashboard</span>
+                <span class="font-medium">Dashboard</span>
+            </a>
+
+            <a href="#"
+                class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-slate-500 dark:text-slate-400 hover:bg-primary/10 hover:text-primary">
+                <span class="material-symbols-outlined">library_books</span>
+                <span class="font-medium">Games Management</span>
+            </a>
+
+            <a href="#"
+                class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-slate-500 dark:text-slate-400 hover:bg-primary/10 hover:text-primary">
+                <span class="material-symbols-outlined">analytics</span>
+                <span class="font-medium">Statistics</span>
+            </a>
+
+            <a href="#"
+                class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-slate-500 dark:text-slate-400 hover:bg-primary/10 hover:text-primary">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="font-medium">Settings</span>
+            </a>
+        </nav>
+        <div class="p-4 mt-auto">
+            <div class="glass-panel rounded-2xl p-4 mb-4">
+                <p class="text-xs text-slate-400 mb-2 uppercase font-bold tracking-widest">Server Status</p>
+                <div class="flex items-center gap-2">
+                    <div class="size-2 bg-green-500 rounded-full animate-pulse"></div>
+                    <span class="text-sm font-medium">Global Nodes: Active</span>
+                </div>
+            </div>
+            <button
+                class="w-full flex items-center justify-center gap-2 px-4 py-3 bg-slate-200 dark:bg-accent-purple rounded-xl font-bold hover:bg-red-500/20 hover:text-red-500 transition-all">
+                <span class="material-symbols-outlined text-lg">logout</span>
+                Logout
+            </button>
+        </div>
+    </aside>
+<div id="game-section" class="page-section mx-auto">
+    <main class="flex-1 max-w-[1400px] w-full mx-auto p-6 space-y-6">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+                <nav class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 mb-2">
+                    <a class="hover:text-primary" id="dashboard" href="#">Dashboard</a>
+                    <span class="material-symbols-outlined text-xs">chevron_right</span>
+                    <span class="text-slate-900 dark:text-slate-100">Games Management</span>
+                </nav>
+                <h2 class="text-3xl font-bold">Games Management</h2>
+                <p class="text-slate-500 dark:text-slate-400 mt-1">Manage, update and track your global gaming library.
+                </p>
+            </div>
+        </div>
+        <div class="bg-white text-black rounded-xl shadow-lg  p-6">
+            <form onsubmit="event.preventDefault()">
+                <input type="text" id="gameName" placeholder="Enter game name"
+                    class="border border-gray-300 rounded-lg px-4 py-1">
+                <input type="url" id="gameImg" placeholder="enter img url"
+                    class="border border-gray-300 rounded-lg px-4 py-1">
+                <input type="text" id="gamePrice" placeholder="Enter game price"
+                    class="border border-gray-300 rounded-lg px-4 py-1">
+                <input type="date" id="gameDate" class="border border-gray-300 rounded-lg px-4 py-1">
+                <input type="text" id="gameJanr" placeholder="enter game janr"
+                    class="border border-gray-300 rounded-lg px-4 py-1">
+                <textarea id="gameDesc" placeholder="enter game description "
+                    class="border border-gray-300 rounded-lg px-4 py-1 block mt-4 w-full h-[100px] resize-none focus:outline-none"></textarea>
+                <button id="addbtn" onclick="addData()" type="button" class="bg-blue-500 rounded-lg p-2 mt-4 text-white">
+                    Add Game
+                </button>
+                <button id="update" onclick="updateGamesData()"
+                    class="bg-green-500 rounded-lg p-2 mt-4 text-white hidden">Update game</button>
+            </form>
+        </div>
+        <!-- Filter Bar -->
+        <div
+            class="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-4 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-3">
+                <div class="relative">
+                    <button
+                        class="flex items-center gap-2 px-4 py-2 bg-slate-100 dark:bg-white/5 rounded-lg hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+                        <span class="material-symbols-outlined text-sm">filter_alt</span>
+                        <span class="text-sm font-medium">All Genres</span>
+                        <span class="material-symbols-outlined text-xs">expand_more</span>
+                    </button>
+                </div>
+                <div class="relative">
+                    <button
+                        class="flex items-center gap-2 px-4 py-2 bg-slate-100 dark:bg-white/5 rounded-lg hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+                        <span class="material-symbols-outlined text-sm">bolt</span>
+                        <span class="text-sm font-medium">Status</span>
+                        <span class="material-symbols-outlined text-xs">expand_more</span>
+                    </button>
+                </div>
+                <div class="h-8 w-px bg-slate-200 dark:bg-white/10 mx-1"></div>
+                <button class="text-slate-500 hover:text-primary text-sm font-medium transition-colors">Clear
+                    Filters</button>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="relative">
+                    <button
+                        class="flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary rounded-lg border border-primary/20 hover:bg-primary/20 transition-colors">
+                        <span class="material-symbols-outlined text-sm">layers</span>
+                        <span class="text-sm font-bold">Bulk Actions</span>
+                        <span class="material-symbols-outlined text-xs">expand_more</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Table Container -->
+        <div
+            class="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl overflow-hidden shadow-sm">
+            <div class="overflow-x-auto custom-scrollbar">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-50 dark:bg-white/5 border-b border-slate-200 dark:border-white/10">
+                            <th class="px-6 py-4 w-12">
+                                <input
+                                    class="rounded border-slate-300 dark:border-white/20 bg-transparent text-primary focus:ring-primary"
+                                    type="checkbox" />
+                            </th>
+                            <th class="px-4 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">ID</th>
+                            <th class="px-4 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Cover</th>
+                            <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Title</th>
+                            <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Genre</th>
+                            <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Release Date
+                            </th>
+                            <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Price</th>
+                            <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Status</th>
+                            <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider text-right">
+                                Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody" class="divide-y divide-slate-200 dark:divide-white/10">
+
+
+                    </tbody>
+                </table>
+            </div>
+        
+            <!-- Pagination -->
+
+        </div>
+
+    </main>
+</div>
+    <!-- Footer Area -->
+    <script src="../main.js"></script>
+</body>
+
+</html>
